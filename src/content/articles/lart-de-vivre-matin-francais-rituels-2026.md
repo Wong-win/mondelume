@@ -42,7 +42,7 @@ France Inter, France Culture, ou la radio locale qu'on écoute depuis l'enfance.
 
 L'avantage sur la musique ou le podcast, c'est que la radio se vit sans qu'on lui prête toute son attention. On peut l'écouter d'une oreille, l'oublier, y revenir. Elle accompagne sans exiger.
 
-## Le出门前十分钟
+## Les dix minutes avant de sortir
 
 Vers huit heures, huit heures et demie, le matin bascule. On a pris son café, on a lu trois pages, on a écouté un bulletin météo. Il reste une dizaine de minutes avant de sortir. Ces dix minutes sont sacrées — on les utilise pour un dernier geste lent : choisir ses vêtements avec soin, fermer les volets, ranger la table du petit-déjeuner, donner un coup d'œil à la liste de la journée sans la commenter.
 

@@ -17,7 +17,7 @@ Trois domaines concentrent l’immense majorité des risques domestiques : les m
 
 ## Les mots de passe : l’hygiène de base, enfin tenable
 
-Le principe est connu, et pourtant peu appliqué : un mot de passe est unique, long, et difficile à deviner. La majorité des gens réutilisent le même mot de passe — ou deux ou trois variantes — sur des dizaines de services. C’est l’erreur la plus coûteuse, parce qu’une seule fuite chez un petit服务商 suffit à compromettre la banque, les mails, le réseau social.
+Le principe est connu, et pourtant peu appliqué : un mot de passe est unique, long, et difficile à deviner. La majorité des gens réutilisent le même mot de passe — ou deux ou trois variantes — sur des dizaines de services. C’est l’erreur la plus coûteuse, parce qu’une seule fuite chez un petit fournisseur suffit à compromettre la banque, les mails, le réseau social.
 
 La solution tient en un mot : gestionnaire de mots de passe. Un logiciel dédié, installé sur le téléphone et l’ordinateur, qui retient tous les mots de passe et en génère automatiquement de nouveaux, robustes, pour chaque service. Le seul mot de passe à retenir est celui du gestionnaire lui-même — il doit donc être particulièrement solide et long. Une phrase entière, facile à mémoriser, fait l’affaire : elle n’a pas besoin d’être complexe, juste longue et personnelle.
 

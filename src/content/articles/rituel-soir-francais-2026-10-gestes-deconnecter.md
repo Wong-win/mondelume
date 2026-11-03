@@ -25,7 +25,7 @@ Le rituel du soir, chez moi, commence à 21 h. Pas à 21 h 30, pas après le der
 
 **Geste 2 — Baisser la lumière de moitié.** Toutes les lampes de la maison, d'un coup, à intensité réduite. On ne vit pas dans le noir, on vit dans une pénombre douce. Les yeux, qui ont passé huit heures devant des écrans, ont besoin de ce signal. La lumière bleue dit « reste éveillé ». La lumière chaude dit « tu peux lâcher ». Une simple ampoule à 2 700 K, posée dans une lampe en papier, suffit à transformer l'atmosphère. J'ai remplacé toutes mes ampoules du salon en 2024. Je ne reviendrai pas en arrière.
 
-**Geste 3 — Éteindre les écrans professionnels.** Le téléphone perso reste accessible — pour lire, pour écouter de la musique, pour regarder une photo. Mais l'ordinateur, la boîte mail, Slack, Notion, tout ce qui touche au travail, s'éteint à 21 h 05. Non négociable. J'ai mis un raccourci sur mon bureau qui ferme三十 applications d'un coup. C'est brutal, c'est idiot, c'est efficace. On ne négocie pas avec son agenda professionnel le soir. Si quelque chose est vraiment urgent, cela peut attendre vingt-trois heures huit.
+**Geste 3 — Éteindre les écrans professionnels.** Le téléphone perso reste accessible — pour lire, pour écouter de la musique, pour regarder une photo. Mais l'ordinateur, la boîte mail, Slack, Notion, tout ce qui touche au travail, s'éteint à 21 h 05. Non négociable. J'ai mis un raccourci sur mon bureau qui ferme trente applications d'un coup. C'est brutal, c'est idiot, c'est efficace. On ne négocie pas avec son agenda professionnel le soir. Si quelque chose est vraiment urgent, cela peut attendre vingt-trois heures huit.
 
 **Geste 4 — La tisane, ou le verre d'eau chaude.** Je ne bois plus de café après 16 h depuis six ans. Le soir, c'est eau chaude citronnée, ou verveine, ou camomille si je sens que je vais ruminer. La préparation de la boisson est déjà un rituel en soi : faire bouillir, choisir la tasse, attendre deux minutes, s'asseoir. Trois minutes pendant lesquelles on ne fait rien d'autre que préparer quelque chose pour soi.
 
@@ -87,4 +87,4 @@ C'est pourquoi le rituel du soir revient aujourd'hui. Pas comme une mode wellnes
 
 **Est-ce que c'est français ?** À moitié. Le rituel du soir existe dans toutes les cultures — les Anglais ont leur cup of tea, les Japonais ont leur bain, les Scandinaves leur sauna. La version française a cette particularité d'être lente, domestique, sans accessoire exotique. Elle ne demande que ce qu'on a déjà : une maison, un lit, un carnet, et la décision de ralentir.
 
-Je ne dirai pas que ce rituel a changé ma vie. Je dirai qu'il a changé mes nuits. Et mes nuits, depuis trois ans,决定了 mes jours. C'est déjà beaucoup.
+Je ne dirai pas que ce rituel a changé ma vie. Je dirai qu'il a changé mes nuits. Et mes nuits, depuis trois ans, déterminent mes jours. C'est déjà beaucoup.

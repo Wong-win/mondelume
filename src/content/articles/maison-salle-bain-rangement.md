@@ -57,7 +57,7 @@ Le métal, enfin — acier inoxydable ou aluminium — apporte une note plus con
 
 ## Ce qui change avec un bon rangement
 
-Une salle de bain bien rangée change plusieurs choses au quotidien. Le matin, on ne perd plus de temps à chercher le tube de dentifrice ou la crème qu’on a移 ailleurs. Le soir, on retrouve facilement ses produits, sans déplacer trois flacons avant de trouver le bon. Le ménage devient plus rapide : moins de produits sur les étagères signifie moins de surfaces à dépoussiérer, moins de petits coins où la saleté s’accumule.
+Une salle de bain bien rangée change plusieurs choses au quotidien. Le matin, on ne perd plus de temps à chercher le tube de dentifrice ou la crème qu’on a déplacé ailleurs. Le soir, on retrouve facilement ses produits, sans déplacer trois flacons avant de trouver le bon. Le ménage devient plus rapide : moins de produits sur les étagères signifie moins de surfaces à dépoussiérer, moins de petits coins où la saleté s’accumule.
 
 Au-delà du confort, le rangement modifie aussi le rapport qu’on a à ses produits. On voit ce qu’on a, on utilise ce qu’on garde, on n’achète plus en double parce qu’on a oublié l’existant. Cette prise de conscience suffit souvent à réduire les achats impulsifs et à dépenser moins pour des produits qu’on apprécie davantage.
 
